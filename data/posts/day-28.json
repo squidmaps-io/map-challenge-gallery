@@ -1,5 +1,248 @@
 [
   {
+    "id": "bluesky:at://did:plc:iwwm3zg3ebafkj7f7727rf34/app.bsky.feed.post/65oh2pyqueyju",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/walkably.org/post/65oh2pyqueyju",
+    "author": {
+      "name": "Walkably",
+      "handle": "@walkably.org",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:iwwm3zg3ebafkj7f7727rf34/bafkreiagmb7lt33dhdwm5ryf74723yjjmuyamqpjabfacykjhhii7pbtke"
+    },
+    "text": "Day 28, Feeling: how pleasant a street is to walk. Within 150 m of this spot in Lisbon's Alfama: Rua da Judiaria 94 out of 100 (car-free section, likely shaded in summer), Largo do Limoeiro 40 (local…",
+    "postedAt": "2026-11-28T15:30:02.000Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:iwwm3zg3ebafkj7f7727rf34/bafkreice3wk6e2tmfk3bpen5d37jl3yscxsspzqeggnjxhc56a77c3uwbu",
+    "color": "#f8f8f8",
+    "hash": "c040601202000292",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:bd6k5d6skn5zapt7nbomnldz/app.bsky.feed.post/3n3eytg6q4k25",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/mepa1363.com/post/3n3eytg6q4k25",
+    "author": {
+      "name": "abraham poorazizi",
+      "handle": "@mepa1363.com",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bd6k5d6skn5zapt7nbomnldz/bafkreiaoowepcppbltddmwkxr43mj6sybam423blp3l7autlzwps3uyqey"
+    },
+    "text": "Day 28 of #30DayMapChallenge: Senses: feeling. I mapped how people felt the 2010 Val-des-Bois earthquake. Of 615 respondents near Parliament Hill, nine felt nothing, while others reported shaking as…",
+    "postedAt": "2026-11-28T15:19:09.377Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:bd6k5d6skn5zapt7nbomnldz/bafkreifvz36zgxyhynok7tsaa33lpddbog7oewg37sjpyofv72pxsd7l3u",
+    "color": "#282828",
+    "hash": "22954bc9999d4e79",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:bjm7fq6jgotowpim5ggfbzw6/app.bsky.feed.post/3n3eybgz6lc2m",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/ansgarw.bsky.social/post/3n3eybgz6lc2m",
+    "author": {
+      "name": "Ansgar Wolsing",
+      "handle": "@ansgarw.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bjm7fq6jgotowpim5ggfbzw6/bafkreidt4ovnxs46le3sp5gaz233kvnfkchpskaac2tviv3feuwanqot7a"
+    },
+    "text": "Are we not angry enough? The 6 most severe speed limit violations in Cologne during daytime (6 am to 8 pm) within the city. At these speeds, a collision with a pedestrian or cyclist would almost cert…",
+    "postedAt": "2026-11-28T15:09:06.277Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:bjm7fq6jgotowpim5ggfbzw6/bafkreic5p2oj5d5pusm4gcsyzxhvft3rox3ntw5mnfocdeecjsoxc6hhwi",
+    "color": "#f8f8f8",
+    "hash": "c8a0b2b4b4b6a4c0",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:ogassymqxmcwphwo2icaq3ts/app.bsky.feed.post/3n3ey3by6ss2t",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/kennethfield.bsky.social/post/3n3ey3by6ss2t",
+    "author": {
+      "name": "Kenneth Field",
+      "handle": "@kennethfield.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ogassymqxmcwphwo2icaq3ts/bafkreidfqfyhv3p4o2dy6tnwupyjmnd4oqrohllgsvnbo23zx3mmq4uvve"
+    },
+    "text": "Day 332 of #365DaysOfMaps. November 28th is Red Planet Day. #30DayMapChallenge day 28 tie-in: feeling. Cartography is about look and feel. I tried something different. Different aesthetics. Different…",
+    "postedAt": "2026-11-28T15:05:39.673Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ogassymqxmcwphwo2icaq3ts/bafkreibxwe42cdhkirdol7wd2x7qjn6457ovveuglifj3zsnuoswilgepi",
+    "color": "#583838",
+    "hash": "4836754d1713790f",
+    "imageCount": 2,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:i5gdtucpzg75nul2kuk5uefq/app.bsky.feed.post/3n3eve6d67j2b",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/bdgroves.bsky.social/post/3n3eve6d67j2b",
+    "author": {
+      "name": "Brooks Groves",
+      "handle": "@bdgroves.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i5gdtucpzg75nul2kuk5uefq/bafkreici2sqmt232tknaa2sf5ermc4twdoi2ahtyu3yhjwc5b6aabzyf3m"
+    },
+    "text": "Day 28 of #30DayMapChallenge · Feeling Did you feel it? Nisqually, 2001 There's more behind it on the page. #earthquake #Nisqually brooksgroves.com/30DayMapChallenge/2026/share/day-28.html",
+    "postedAt": "2026-11-28T14:16:56.586Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i5gdtucpzg75nul2kuk5uefq/bafkreihfme64bi7pn2ie6lkz2evellmzp34uqxysnoarfypc6m5qdj5g2m",
+    "color": "#f8f8e8",
+    "hash": "90c8c9e2e3cccc84",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://framapiaf.org/users/joelmariteau/statuses/117694446436220112",
+    "platform": "mastodon",
+    "url": "https://framapiaf.org/@joelmariteau/117694446436220112",
+    "author": {
+      "name": "Joël Mariteau",
+      "handle": "@joelmariteau@framapiaf.org",
+      "avatar": "https://stockage.framapiaf.org/framapiaf/accounts/avatars/000/286/272/original/6b331889b0781db2.png"
+    },
+    "text": "#30DayMapChallenge @ Day28 : Senses: Feeling - La plage des Amourettes",
+    "postedAt": "2026-11-28T14:05:31.998Z",
+    "day": 28,
+    "image": "https://stockage.framapiaf.org/framapiaf/media_attachments/files/117/694/439/750/698/646/small/f9ca8842f1400709.jpg",
+    "color": "#286868",
+    "hash": "08b1316cf80ce779",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:hude6fqrrt6tmpcj2t4qjqxo/app.bsky.feed.post/3n3etabgq6k2l",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/douggreenfield.bsky.social/post/3n3etabgq6k2l",
+    "author": {
+      "name": "Doug Greenfield",
+      "handle": "@douggreenfield.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hude6fqrrt6tmpcj2t4qjqxo/bafkreia7cv6tdyxu3bsgzfh3mickq27b2ch2lhdyrfctfx43boe6mdmdtu"
+    },
+    "text": "#30DayMapChallenge Day 28: Feeling #LakeOntario How do people around Lake Ontario feel about the boneheaded renaming scheme? Strongly negative on both sides",
+    "postedAt": "2026-11-28T13:38:58.169Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hude6fqrrt6tmpcj2t4qjqxo/bafkreihr6bb4stx2qgut7who6h3bhiovlkcjjczxgxpo5fspo2rbcfgqgi",
+    "color": "#080808",
+    "hash": "331919776169796e",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:ldx3ttdm4rpjg7neox6k3baa/app.bsky.feed.post/3n3eofo2ovk23",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/glosrecords.bsky.social/post/3n3eofo2ovk23",
+    "author": {
+      "name": "Gloucestershire Centre for Environmental Records",
+      "handle": "@glosrecords.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ldx3ttdm4rpjg7neox6k3baa/bafkreifjr4gcw7msd24kvvfkfwsmmmsa5hqh5urtzhnhc6za2g6sbbn7te"
+    },
+    "text": "#30DayMapChallenge Day 28: Feeling 😢 storymaps.arcgis.com/stories/5f11...",
+    "postedAt": "2026-11-28T12:12:30.471Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldx3ttdm4rpjg7neox6k3baa/bafkreiei5sx3prem4vfwutxdbywrf7xxovu4oavxui3lzhnxmtcadpmrxe",
+    "color": "#f8e8d8",
+    "hash": "a13135dc78a068aa",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://fosstodon.org/users/wnd/statuses/117693786502742300",
+    "platform": "mastodon",
+    "url": "https://fosstodon.org/@wnd/117693786502742300",
+    "author": {
+      "name": "Will Deakin",
+      "handle": "@wnd@fosstodon.org",
+      "avatar": "https://cdn.fosstodon.org/accounts/avatars/109/591/276/523/700/400/original/14496ab189284233.jpg"
+    },
+    "text": "For the twenty eighth #30MapsInAMonth as the theme is a map of feelings, here is a map of \"urban happiness\". Or at least a summed rank of three factors the Happy City Index (https://happy-city-index.…",
+    "postedAt": "2026-11-28T11:17:42.213Z",
+    "day": 28,
+    "image": "https://cdn.fosstodon.org/media_attachments/files/117/693/769/531/826/565/small/84d1f23519a64185.png",
+    "color": "#f8f8f8",
+    "hash": "001038bcb2d25000",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:s5sz3q5ffbgcdymwohle4tmf/app.bsky.feed.post/3n3ehpagwr422",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/karaman.is/post/3n3ehpagwr422",
+    "author": {
+      "name": "Georgios Karamanis",
+      "handle": "@karaman.is",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s5sz3q5ffbgcdymwohle4tmf/bafkreid4ne4tuljzxtiyjft6swcrukayfhu6gi3xca6m2atnukb2w7mgiu"
+    },
+    "text": "Day 28 of #30DayMapChallenge, Feeling. How often people in Uppsala take another way to avoid an unpleasant place near home. 13% often do across the city, from 2% to 26% between areas. Code: github.co…",
+    "postedAt": "2026-11-28T10:12:33.475Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s5sz3q5ffbgcdymwohle4tmf/bafkreifkvnbxzlnrer7kvxrpo7xa6mazasb2ipsoaqdkmuympabnmcsj5e",
+    "color": "#f8f8f8",
+    "hash": "d4d4e6f0d0c8e4e0",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:z4koboqgdvlm7gwola6ltkaf/app.bsky.feed.post/3n3egohntb52p",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/kerbsight.co.uk/post/3n3egohntb52p",
+    "author": {
+      "name": "Kerbsight",
+      "handle": "@kerbsight.co.uk",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z4koboqgdvlm7gwola6ltkaf/bafkreianh4i2y7gzm4mdusjemjszmpxkv7e7afflppg6xklocxmi7b3hfq"
+    },
+    "text": "#30DayMapChallenge Day 28: Feeling \"How anxious did you feel yesterday?\" The map shows the average answer, 0 to 10, by council in England and Wales. Across the UK it was 2.8 to 3.0 in every quarter f…",
+    "postedAt": "2026-11-28T09:54:01.735Z",
+    "day": 28,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Az4koboqgdvlm7gwola6ltkaf/bafkreiazv4mdpzwa3xn7lotb56rbnx73j3qg4bzdb3tyz3lq4zg4w45lni/thumbnail.jpg",
+    "color": "#081818",
+    "hash": "637360400000004d",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://mapstodon.space/users/NordAufNordost/statuses/117693124830740699",
+    "platform": "mastodon",
+    "url": "https://mapstodon.space/@NordAufNordost/117693124830740699",
+    "author": {
+      "name": "NordAufNordost",
+      "handle": "@NordAufNordost@mapstodon.space",
+      "avatar": "https://mapstodon.space/avatars/original/missing.png"
+    },
+    "text": "#30DayMapChallenge Day28: Senses: Feeling A digital map about feelings? How do we express emotions and feelings in the digital world? The answer is simple: with emojis! This map shows the most freque…",
+    "postedAt": "2026-11-28T08:29:25.904Z",
+    "day": 28,
+    "image": "https://mapstodata.s3.eu-west-par.io.cloud.ovh.net/media_attachments/files/117/693/143/444/536/966/small/195779c9391a5872.png",
+    "color": "#b8c8c8",
+    "hash": "9a33334aac2d7172",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:bqt7wu5sr2o56exy33rso5oe/app.bsky.feed.post/3n3eaw6rc452v",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/mierune.bsky.social/post/3n3eaw6rc452v",
+    "author": {
+      "name": "MIERUNE Inc.",
+      "handle": "@mierune.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bqt7wu5sr2o56exy33rso5oe/bafkreibqwlrwtfadco5j6jhkb3yneepik4ttuousyaxfq5nkfci3nhr6sm"
+    },
+    "text": "#30DayMapChallenge Day 28 - Senses: Feeling Where Feelings Live 🥰 Place names that carry a feeling, from Hope to Joy, gathered on one world map. Zoom in to see each place show its emotion! app.kumoy…",
+    "postedAt": "2026-11-28T08:11:12.271Z",
+    "day": 28,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Abqt7wu5sr2o56exy33rso5oe/bafkreifyzz4tfetjkwwwl6zbzzxy2nz32kti6wgpylnwdvn5v2zjqh6tbu/thumbnail.jpg",
+    "color": "#181838",
+    "hash": "ccd5d9d3f3cbebf6",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "url": "https://mastodon.social/@mierune/117693053808253300"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://mastodon.social/ap/users/117437970239169451/statuses/117693053808253300"
+    ]
+  },
+  {
     "id": "bluesky:at://did:plc:brms6cjlibiwcwfhiyge6cmo/app.bsky.feed.post/3n3e6mcg65s26",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/iwo-jima.bsky.social/post/3n3e6mcg65s26",
