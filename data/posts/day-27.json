@@ -1,5 +1,23 @@
 [
   {
+    "id": "bluesky:at://did:plc:3ojidejp6teoczuio2bcsmyd/app.bsky.feed.post/3n3hvq23ozk24",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/liamrex.bsky.social/post/3n3hvq23ozk24",
+    "author": {
+      "name": "Liam Reckziegel",
+      "handle": "@liamrex.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3ojidejp6teoczuio2bcsmyd/bafkreiglz5nxx74hcwunjiqjvhwiti523uyfctbvze7oaoosnplsl6bzfe"
+    },
+    "text": "#30DayMapChallenge day 27: new tool first time taking my terratrace lidar into blender. a 26,470-acre slice of the dixie fire at true scale, 3,680 ft of relief, burn severity painted on the ground an…",
+    "postedAt": "2026-11-29T19:01:34.006Z",
+    "day": 27,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3A3ojidejp6teoczuio2bcsmyd/bafkreiaic3urwqwji6wdgaqfhqxggvgli4gapfbm3bumabxnmlu3u7akzu/thumbnail.jpg",
+    "color": "#282838",
+    "hash": "78602972f3b0c521",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
     "id": "bluesky:at://did:plc:ctldwirrhljnpw4g62v2neap/app.bsky.feed.post/3n3eofcqtsc2b",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/clementinecttn.bsky.social/post/3n3eofcqtsc2b",
