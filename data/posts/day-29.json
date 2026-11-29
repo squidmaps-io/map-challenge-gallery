@@ -1,5 +1,77 @@
 [
   {
+    "id": "bluesky:at://did:plc:okii3zmymwq2hejauqlnivq2/app.bsky.feed.post/3n3gngdncuii2",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/hansakwast.fosstodon.org.ap.brid.gy/post/3n3gngdncuii2",
+    "author": {
+      "name": "Hans van der Kwast :qgis:",
+      "handle": "@hansakwast.fosstodon.org.ap.brid.gy",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:okii3zmymwq2hejauqlnivq2/bafkreicf6rb4lahemcc3xfaiybwolq4k4jixanvkvdsqe7tl7xagqj52iy"
+    },
+    "text": "#30DayMapChallenge Day 29: Raster 🟦 From pixel to river: the Geul catchment (342 km², about half in Belgium), traced cell by cell with the native hydrology tools new in #QGIS 4.4. Inset: every 5 m c…",
+    "postedAt": "2026-11-29T07:00:13.000Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:okii3zmymwq2hejauqlnivq2/bafkreihaovlx3cyl2duquitjlhubiu7wjvhbw227jjjqptyt3x7xlonsim",
+    "color": "#f8f8f8",
+    "hash": "2286c2e0e0f8b080",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:ypyh6tp6tx5n77twqz2qmytt/app.bsky.feed.post/3n3g2jekx6s27",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jpamado.bsky.social/post/3n3g2jekx6s27",
+    "author": {
+      "name": "jpamado.bsky.social",
+      "handle": "@jpamado.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ypyh6tp6tx5n77twqz2qmytt/bafkreieghqrkbcgnqrhoi6h6fhouadk6icc4yagpahqotmodfm52fuqxmm"
+    },
+    "text": "#30DayMapChallenge Day 29: RASTER - THE HIGHEST MOUNTAIN IN CONTINENTAL PORTUGAL - The location of the highest mountain in Continental Portugal, 'Serra da Estrela', as a composite image made using a…",
+    "postedAt": "2026-11-29T01:21:59.372Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ypyh6tp6tx5n77twqz2qmytt/bafkreibbg5qwtyqvtvaqmrmq3n4m3k7cynahnhs73ybp577kssa2ucho5m",
+    "color": "#f8f8f8",
+    "hash": "e6b8b183c680a28a",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:esmirfb5axy5skm7eituna3u/app.bsky.feed.post/3n3fwsevels2a",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/mildthing99.bsky.social/post/3n3fwsevels2a",
+    "author": {
+      "name": "BC",
+      "handle": "@mildthing99.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:esmirfb5axy5skm7eituna3u/bafkreida3e3fuf5zfqkxwjxewukwrhlws2yzculwsmma7pfuvr6qhnlxzm"
+    },
+    "text": "✒️CS Lewis b 29 Nov 1898 in Belfast, Ireland. 📖Created the fictional world of Narnia 🛰️Wrote #scifi e.g. 'The Space Trilogy' so he would likely have been intrigued by #RemoteSensing images of the l…",
+    "postedAt": "2026-11-29T00:15:26.735Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:esmirfb5axy5skm7eituna3u/bafkreihxjpxcu7gvymshczkdxucwqtutlkmozijbvw3g4ptxmwbvfb3vb4",
+    "color": "#f8f8f8",
+    "hash": "afa62ba3a3373613",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:ml2g5dbzonolw3kanf2eiy4y/app.bsky.feed.post/3n3fuefvcr22z",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/bioinformatician.bsky.social/post/3n3fuefvcr22z",
+    "author": {
+      "name": "Loukas Theodosiou",
+      "handle": "@bioinformatician.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ml2g5dbzonolw3kanf2eiy4y/bafkreicpt2g7cnz2q7m6rwmnu4goozeqeqmeplem73ah7xss5ar74ivmiu"
+    },
+    "text": "#Day29 #Raster of the #30DayMapChallenge: Thessaly's plain turns green twice a year. Satellite greenness through 2024: the fields peak in March, fade by June, then green again in September. The hill…",
+    "postedAt": "2026-11-28T23:31:50.540Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Aml2g5dbzonolw3kanf2eiy4y/bafkreid7qx7x55wgdccdcfcn6gtq3ijeftvprujmh6cyvlituqd46ar2zi/thumbnail.jpg",
+    "color": "#f8f8f8",
+    "hash": "a496b0d0c8ec94a8",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
     "id": "bluesky:at://did:plc:c25e6vi7ojpyitmoi3xpuvpf/app.bsky.feed.post/3n3fhkmgj7k2t",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/thoughtfulnz.bsky.social/post/3n3fhkmgj7k2t",

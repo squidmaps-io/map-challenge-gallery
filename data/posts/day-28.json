@@ -1,5 +1,68 @@
 [
   {
+    "id": "bluesky:at://did:plc:ypyh6tp6tx5n77twqz2qmytt/app.bsky.feed.post/3n3fqufzunc27",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/jpamado.bsky.social/post/3n3fqufzunc27",
+    "author": {
+      "name": "jpamado.bsky.social",
+      "handle": "@jpamado.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ypyh6tp6tx5n77twqz2qmytt/bafkreieghqrkbcgnqrhoi6h6fhouadk6icc4yagpahqotmodfm52fuqxmm"
+    },
+    "text": "#30DayMapChallenge Day 28 - SENSES: FEELING - TOUCHING GEOGRAPHY - Illustrating a range of methods for presenting geographic information to meet the needs of blind users, users with low vision, and s…",
+    "postedAt": "2026-11-28T22:29:12.578Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ypyh6tp6tx5n77twqz2qmytt/bafkreibom3wmrqx7tslfirk2gdyuhwzw6urloqfovq4jhlqqrnavgtndna",
+    "color": "#f8f8f8",
+    "hash": "0f3f0f8c67636ab9",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:vmhueh6cb76rpiinadtuvmz3/app.bsky.feed.post/3n3foscpits2v",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/chriswhong.bsky.social/post/3n3foscpits2v",
+    "author": {
+      "name": "Chris Whong",
+      "handle": "@chriswhong.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmhueh6cb76rpiinadtuvmz3/bafkreifpst7et3j72eobpykuzp5lzrbyl7juito7l3snds6web5kd3bdk4"
+    },
+    "text": "#30DayMapChallenge Day 28: Feelings U.S. towns and neighborhoods named for a feeling, from Surprise, Arizona to Good Grief, Idaho. Made with @squidmaps.bsky.social squidmaps.io/chriswhong/t...",
+    "postedAt": "2026-11-28T21:52:14.511Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vmhueh6cb76rpiinadtuvmz3/bafkreic4gas6s72d53i2t2kxfwmltuhvr3mjn2vyzzakpy7vr5yp2tqxeq",
+    "color": "#181818",
+    "hash": "6e7675737c707070",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:y2tlozu7i2chvfwmkrlnqp4i/app.bsky.feed.post/3n3fmpijzk22g",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/latlong.shop/post/3n3fmpijzk22g",
+    "author": {
+      "name": "Stephen Kennedy",
+      "handle": "@latlong.shop",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:y2tlozu7i2chvfwmkrlnqp4i/bafkreifpi5oofwzwk27rdffnkvs2gqcck3hdh2majtfrsmfrjnhelrd64i"
+    },
+    "text": "#30daymapchallenge Day 28 Senses: Feeling | Tactile Paving Tactile paving is the textured pavement at crossings that people with no or low vision feel underfoot or with a cane to find the street’s ed…",
+    "postedAt": "2026-11-28T21:14:52.476Z",
+    "day": 28,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:y2tlozu7i2chvfwmkrlnqp4i/bafkreidnz7dnvc2fla6q4adh64uy3e6s2lornunq6gtmqpdrg7rmmr6npm",
+    "color": "#080818",
+    "hash": "7121c38d2d189860",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "url": "https://bsky.app/profile/did:plc:y2tlozu7i2chvfwmkrlnqp4i/post/3n3fmpijzk22g"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://bsky.brid.gy/convert/ap/at://did:plc:y2tlozu7i2chvfwmkrlnqp4i/app.bsky.feed.post/3n3fmpijzk22g"
+    ]
+  },
+  {
     "id": "bluesky:at://did:plc:dhkzuubapdaekmh6twharwqu/app.bsky.feed.post/3n3fekepbks2t",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/jmviglino.bsky.social/post/3n3fekepbks2t",
