@@ -1,5 +1,338 @@
 [
   {
+    "id": "bluesky:at://did:plc:ep6w6k6vairntjcqdbpsfyzd/app.bsky.feed.post/3n3hhwr26dc2b",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/relytworks.bsky.social/post/3n3hhwr26dc2b",
+    "author": {
+      "name": "relytworks.bsky.social",
+      "handle": "@relytworks.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ep6w6k6vairntjcqdbpsfyzd/bafkreibuu4kbgfocogrvjxn4wjyqidazpwejcdrolqnlf4r56rxvn3wu2i"
+    },
+    "text": "Day 29 · Raster. Iceland as stacked strata of an elevation raster, each band a height slice of the DEM, glowing on the highest ground. Data: public elevation data. Made with Printed Canyon, which I r…",
+    "postedAt": "2026-11-29T14:54:46.916Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ep6w6k6vairntjcqdbpsfyzd/bafkreieqtbftbnswgz62oaz272rj3yazyh3rua5bmy6p6tlqhrlrurrw5a",
+    "color": "#181818",
+    "hash": "00340f070e28040c",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "url": "https://mastodon.social/@relytworks/117700302499760259"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://mastodon.social/ap/users/117536605118244544/statuses/117700302499760259"
+    ]
+  },
+  {
+    "id": "mastodon:https://mastodon.social/users/gontsa/statuses/117700289721439980",
+    "platform": "mastodon",
+    "url": "https://mastodon.social/@gontsa/117700289721439980",
+    "author": {
+      "name": "Gontsa",
+      "handle": "@gontsa@mastodon.social",
+      "avatar": "https://files.mastodon.social/accounts/avatars/108/196/746/299/802/316/original/8cf57cef713c921e.jpeg"
+    },
+    "text": "Day 29. Raster #30DayMapChallenge Who was erased? Crimea in 12 pixel maps. Early 1700s: ~95% Crimean Tatar. 1959, after the 1944 genocide by deportation: one pixel left (417 people). 2001: 10%. 1 pix…",
+    "postedAt": "2026-11-29T14:51:33.455Z",
+    "day": 29,
+    "image": "https://files.mastodon.social/media_attachments/files/117/700/287/461/046/792/small/b4b9e63f2a039569.png",
+    "color": "#181818",
+    "hash": "6455555555d55565",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "url": "https://bsky.app/profile/gontsa.bsky.social/post/3n3hhrfnzpk2k"
+      }
+    ],
+    "mergedIds": [
+      "bluesky:at://did:plc:64h65posxczkfhyskzcfvrma/app.bsky.feed.post/3n3hhrfnzpk2k"
+    ]
+  },
+  {
+    "id": "bluesky:at://did:plc:hude6fqrrt6tmpcj2t4qjqxo/app.bsky.feed.post/3n3hh6euuas2l",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/douggreenfield.bsky.social/post/3n3hh6euuas2l",
+    "author": {
+      "name": "Doug Greenfield",
+      "handle": "@douggreenfield.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hude6fqrrt6tmpcj2t4qjqxo/bafkreia7cv6tdyxu3bsgzfh3mickq27b2ch2lhdyrfctfx43boe6mdmdtu"
+    },
+    "text": "#30DayMapChallenge Day 29: Raster #LakeOntario Depth of Lake Ontario using a diamond shaped grid. I spent hours trying to fix the No Data points but computer keeps crashing so this is what I can do b…",
+    "postedAt": "2026-11-29T14:41:08.983Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hude6fqrrt6tmpcj2t4qjqxo/bafkreieojrjbtzgtbwfiz6zphv6wwqmjcyktwcfgzx4rmutlidehmnz67a",
+    "color": "#08a8c8",
+    "hash": "0001110576fccd04",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:432cbxpbyzrkhv6pzaxsxoj2/app.bsky.feed.post/3n3hgdbcxfc22",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/dataviz.ar/post/3n3hgdbcxfc22",
+    "author": {
+      "name": "Franco Guiragossian",
+      "handle": "@dataviz.ar",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:432cbxpbyzrkhv6pzaxsxoj2/bafkreieohzzdxtpg4t7u7vdih5xddpvp4b4oi3gc65jbon46l3mpqm7nmq"
+    },
+    "text": "Day 29: Raster #30DayMapChallenge Where does the sunlight land in November? This raster map shows hours of sunshine a day, considering the daylight clouds don't cover (average). It's 31°C in Buenos A…",
+    "postedAt": "2026-11-29T14:25:59.281Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:432cbxpbyzrkhv6pzaxsxoj2/bafkreigswrj4wem5iunvintjmsieimddctiuz3bob2jvq5c3lvetfktkza",
+    "color": "#f8f8f8",
+    "hash": "d0dc9c90d24260a0",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:i5gdtucpzg75nul2kuk5uefq/app.bsky.feed.post/3n3hftmzhry2g",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/bdgroves.bsky.social/post/3n3hftmzhry2g",
+    "author": {
+      "name": "Brooks Groves",
+      "handle": "@bdgroves.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i5gdtucpzg75nul2kuk5uefq/bafkreici2sqmt232tknaa2sf5ermc4twdoi2ahtyu3yhjwc5b6aabzyf3m"
+    },
+    "text": "Day 29 of #30DayMapChallenge · Raster When Rainier's snow melted There's more behind it on the page. #MountRainier #snowpack brooksgroves.com/30DayMapChallenge/2026/share/day-29.html",
+    "postedAt": "2026-11-29T14:17:14.650Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i5gdtucpzg75nul2kuk5uefq/bafkreiajfag2gpgpjaqjxp5bwzx55murv4knhff7lmmgmuyhotu7fov6fu",
+    "color": "#f8f8e8",
+    "hash": "82d0e8e8f8dab8b0",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:y2tlozu7i2chvfwmkrlnqp4i/app.bsky.feed.post/3n3henu5qrk24",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/latlong.shop/post/3n3henu5qrk24",
+    "author": {
+      "name": "Stephen Kennedy",
+      "handle": "@latlong.shop",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:y2tlozu7i2chvfwmkrlnqp4i/bafkreifpi5oofwzwk27rdffnkvs2gqcck3hdh2majtfrsmfrjnhelrd64i"
+    },
+    "text": "#30daymapchallenge Day 29 Raster | Apostle Islands in Hachures Hachures are an old technique to illustrate terrain: short lines down the steepest slope. First attempt here with the pp_hachure algorit…",
+    "postedAt": "2026-11-29T13:56:07.084Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:y2tlozu7i2chvfwmkrlnqp4i/bafkreihhmqcq3z27pylwv7qvgwi2vk3h6vcswllf6kw5wdlis6ku32zhtq",
+    "color": "#f8e8e8",
+    "hash": "f2d1124461238899",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "url": "https://bsky.app/profile/did:plc:y2tlozu7i2chvfwmkrlnqp4i/post/3n3henu5qrk24"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://bsky.brid.gy/convert/ap/at://did:plc:y2tlozu7i2chvfwmkrlnqp4i/app.bsky.feed.post/3n3henu5qrk24"
+    ]
+  },
+  {
+    "id": "bluesky:at://did:plc:s5sz3q5ffbgcdymwohle4tmf/app.bsky.feed.post/3n3hdww7m3j2j",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/karaman.is/post/3n3hdww7m3j2j",
+    "author": {
+      "name": "Georgios Karamanis",
+      "handle": "@karaman.is",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s5sz3q5ffbgcdymwohle4tmf/bafkreid4ne4tuljzxtiyjft6swcrukayfhu6gi3xca6m2atnukb2w7mgiu"
+    },
+    "text": "Day 29 of #30DayMapChallenge, Raster. The grade along 374 km of bike paths in Uppsala, measured every 25 m on Lantmäteriet's ground model and drawn in 5 m cells Code: github.com/gkaramanis/3... #RSta…",
+    "postedAt": "2026-11-29T13:43:15.329Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s5sz3q5ffbgcdymwohle4tmf/bafkreifpxuek6etsclbhgckqdmvltimt4rv5obeydt4ffzxwz6bsftorny",
+    "color": "#e8e8e8",
+    "hash": "e8f086f0e4f0e4e4",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:2nymwfhraoi6puox63ehc5a2/app.bsky.feed.post/3n3hcc62ak22c",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/timostler1.bsky.social/post/3n3hcc62ak22c",
+    "author": {
+      "name": "Tim Ostler",
+      "handle": "@timostler1.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2nymwfhraoi6puox63ehc5a2/bafkreigmye3nhbmxxzv4nmrnbjn6rqtrxndz5f34nnszk7hxaw2axtq4eu"
+    },
+    "text": "#30DayMapChallenge 2026 | Day 29: Raster Data from Statistics Canada showing Land Use across the country in raster form. I tried to use colours which I thought represented realistic and common visual…",
+    "postedAt": "2026-11-29T13:13:47.313Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2nymwfhraoi6puox63ehc5a2/bafkreiepnilcvgte2q2m5laui5fed6hcz22vnov3zkpv5cnhacyrawq33u",
+    "color": "#f8f8f8",
+    "hash": "363070c0e4e4e830",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://fosstodon.org/users/wnd/statuses/117699682177509979",
+    "platform": "mastodon",
+    "url": "https://fosstodon.org/@wnd/117699682177509979",
+    "author": {
+      "name": "Will Deakin",
+      "handle": "@wnd@fosstodon.org",
+      "avatar": "https://cdn.fosstodon.org/accounts/avatars/109/591/276/523/700/400/original/14496ab189284233.jpg"
+    },
+    "text": "For the twenty ninth #30MapsInAMonth the theme is about using raster data. So here is a Digital Elevation Model (DEM) visualisation with a difference. Here are the heights of the trees in #Berlin usi…",
+    "postedAt": "2026-11-29T12:17:03.073Z",
+    "day": 29,
+    "image": "https://cdn.fosstodon.org/media_attachments/files/117/699/664/958/708/255/small/911efdc45b216161.png",
+    "color": "#f8f8f8",
+    "hash": "7af2f1c8c8e8b416",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:bjm7fq6jgotowpim5ggfbzw6/app.bsky.feed.post/3n3h5fgvyh22w",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/ansgarw.bsky.social/post/3n3h5fgvyh22w",
+    "author": {
+      "name": "Ansgar Wolsing",
+      "handle": "@ansgarw.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bjm7fq6jgotowpim5ggfbzw6/bafkreidt4ovnxs46le3sp5gaz233kvnfkchpskaac2tviv3feuwanqot7a"
+    },
+    "text": "How Cologne's colors change through the year You can see how vegetation changes with the seasons, how the drought turns Cologne mostly ochre in July and August, and how the Rhine shrinks when the wat…",
+    "postedAt": "2026-11-29T11:46:08.580Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Abjm7fq6jgotowpim5ggfbzw6/bafkreiggih4ukp2bf27gneozx3slnd2ugyft6ydvsl2wc3mni3rnlk64ea/thumbnail.jpg",
+    "color": "#f8f8f8",
+    "hash": "8271f0969286e070",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:6j7dfu4urjderngdgf2nh7gw/app.bsky.feed.post/3n3h4pqqckk2r",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/ignfrance.bsky.social/post/3n3h4pqqckk2r",
+    "author": {
+      "name": "IGN",
+      "handle": "@ignfrance.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6j7dfu4urjderngdgf2nh7gw/bafkreicpfpntlbe435ovarawf3tbmn73dlzlko6tthvngythtok4gkglx4"
+    },
+    "text": "💧 Cette carte met en scène ces frontières naturelles plutôt que les cours d'eau eux-mêmes. Dressées en 3D, elles révèlent les grandes lignes du relief et épousent les formes du paysage. #30DAYMAPCHA…",
+    "postedAt": "2026-11-29T11:34:00.399Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6j7dfu4urjderngdgf2nh7gw/bafkreieaspfd7ak245sg7bcaq3l6mafhod5joi7ud3uuw7del3c7e4t4p4",
+    "color": "#b898b8",
+    "hash": "52b2ad4f0705979e",
+    "imageCount": 4,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "url": "https://social.numerique.gouv.fr/@ignfrance/117699514160937725"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://social.numerique.gouv.fr/users/ignfrance/statuses/117699514160937725"
+    ]
+  },
+  {
+    "id": "bluesky:at://did:plc:csxfbkrvs6vtb3i6lwehsg3j/app.bsky.feed.post/3n3h36fkrcs2s",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/merrynwalters.uk/post/3n3h36fkrcs2s",
+    "author": {
+      "name": "Merryn",
+      "handle": "@merrynwalters.uk",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:csxfbkrvs6vtb3i6lwehsg3j/bafkreida6tyouj4nls7xp3pakjepjpw4ku72ny26irhtfsmo5pm7ieukwm"
+    },
+    "text": "The #30DayMapChallenge is drawing to a close. On Day 29, the prompt is 'raster'. Before pixels, there were air photos. This 1944 photomap - made by GSGS - is of Langwaden, in Germany, and stitched to…",
+    "postedAt": "2026-11-29T11:06:24.747Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:csxfbkrvs6vtb3i6lwehsg3j/bafkreigejlcc3xjlu7xdnq2j4374yjxadrpp6kqrtypejfy6fs4wa4gcei",
+    "color": "#f8d8b8",
+    "hash": "a08480aa8acec0d0",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:qrkikjfpm3nsf554z4bmwbgp/app.bsky.feed.post/3n3h2tnghr224",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/marineregions.bsky.social/post/3n3h2tnghr224",
+    "author": {
+      "name": "Marine Regions",
+      "handle": "@marineregions.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qrkikjfpm3nsf554z4bmwbgp/bafkreibsoym2ufsdqwaw3ribswjhyzu7jtkjb56rbgw7u342rx6tb3rfzi"
+    },
+    "text": "#30DayMapChallenge | Day 29: Raster Did you know Earth's longest mountain range runs mostly underwater? This map is centered on the Mid-Atlantic ridge, created using GEBCO's global bathymetry grid. F…",
+    "postedAt": "2026-11-29T11:00:23.859Z",
+    "day": 29,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qrkikjfpm3nsf554z4bmwbgp/bafkreidnbfbtrrdjjwhpturq7oo237ewe6plyqk2vvztajlzatoimmzh2y",
+    "color": "#b8c898",
+    "hash": "d0d933e0f074f6c7",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:z4koboqgdvlm7gwola6ltkaf/app.bsky.feed.post/3n3gz6d4nur2m",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/kerbsight.co.uk/post/3n3gz6d4nur2m",
+    "author": {
+      "name": "Kerbsight",
+      "handle": "@kerbsight.co.uk",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z4koboqgdvlm7gwola6ltkaf/bafkreianh4i2y7gzm4mdusjemjszmpxkv7e7afflppg6xklocxmi7b3hfq"
+    },
+    "text": "#30DayMapChallenge Day 29: Raster The age of homes in England and Wales #Maps #UKHousing",
+    "postedAt": "2026-11-29T10:30:03.253Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Az4koboqgdvlm7gwola6ltkaf/bafkreickyoabqhpfmonhyft6dejro5qhw4pxezl5asfhhqv6ssswicf5ja/thumbnail.jpg",
+    "color": "#081818",
+    "hash": "676e68400000004d",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://framapiaf.org/users/joelmariteau/statuses/117698984478755937",
+    "platform": "mastodon",
+    "url": "https://framapiaf.org/@joelmariteau/117698984478755937",
+    "author": {
+      "name": "Joël Mariteau",
+      "handle": "@joelmariteau@framapiaf.org",
+      "avatar": "https://stockage.framapiaf.org/framapiaf/accounts/avatars/000/286/272/original/6b331889b0781db2.png"
+    },
+    "text": "#30DayMApChallenge ~ Day 29 : Raster Plan de masse réalisé à partir d'une image satellite à l'aide du module AI AGent* de Terralab (utilisant AIEdit). * à titre expérimental je le précise. :no_ai: 😈…",
+    "postedAt": "2026-11-29T09:19:37.032Z",
+    "day": 29,
+    "image": "https://stockage.framapiaf.org/framapiaf/media_attachments/files/117/698/955/591/437/338/small/54e5d7343f5f596b.jpg",
+    "color": "#a8b898",
+    "hash": "612b333333371a0c",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:bqt7wu5sr2o56exy33rso5oe/app.bsky.feed.post/3n3grmgxsiq2z",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/mierune.bsky.social/post/3n3grmgxsiq2z",
+    "author": {
+      "name": "MIERUNE Inc.",
+      "handle": "@mierune.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bqt7wu5sr2o56exy33rso5oe/bafkreibqwlrwtfadco5j6jhkb3yneepik4ttuousyaxfq5nkfci3nhr6sm"
+    },
+    "text": "#30DayMapChallenge Day 29 - Raster XYZ Hokusai 🌊 Hokusai's Great Wave, cut into the XYZ tile grid of web maps. Zoom in and watch the pixels turn back into the original print. app.kumoy.io/public/map…",
+    "postedAt": "2026-11-29T08:15:18.419Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Abqt7wu5sr2o56exy33rso5oe/bafkreig5tfiaoryut6qoqvgw6vdxiva72x3otapd6hv5iahd6ieyqvazjq/thumbnail.jpg",
+    "color": "#182838",
+    "hash": "5147777763596364",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "url": "https://mastodon.social/@mierune/117698731607362232"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://mastodon.social/ap/users/117437970239169451/statuses/117698731607362232"
+    ]
+  },
+  {
     "id": "bluesky:at://did:plc:okii3zmymwq2hejauqlnivq2/app.bsky.feed.post/3n3gngdncuii2",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/hansakwast.fosstodon.org.ap.brid.gy/post/3n3gngdncuii2",
