@@ -1,5 +1,68 @@
 [
   {
+    "id": "bluesky:at://did:plc:eumhs72iungosnzbx7b2w6qd/app.bsky.feed.post/3n3jbd3ayqc27",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/maptheclouds.bsky.social/post/3n3jbd3ayqc27",
+    "author": {
+      "name": "maptheclouds.bsky.social",
+      "handle": "@maptheclouds.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eumhs72iungosnzbx7b2w6qd/bafkreigagkcz5n4ban3fcc2vxn6oyofix3bncnlppel5p2xrokfuxowdoa"
+    },
+    "text": "Open City · Day 29/30 · Raster ☁️ Cluj-Napoca as a point cloud, in MapLibre and Three.js. It looks like LiDAR, but no height here was measured. Inspired by Bert Temme. Which building would you scan f…",
+    "postedAt": "2026-11-30T08:01:43.694Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Aeumhs72iungosnzbx7b2w6qd/bafkreiaxpgytp2gksji2zxpndnprz2blado5eefkhxqxm2utfkltdh7bfm/thumbnail.jpg",
+    "color": "#080808",
+    "hash": "716d8e8686960c69",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "mastodon:https://mapstodon.space/users/NordAufNordost/statuses/117701972197617704",
+    "platform": "mastodon",
+    "url": "https://mapstodon.space/@NordAufNordost/117701972197617704",
+    "author": {
+      "name": "NordAufNordost",
+      "handle": "@NordAufNordost@mapstodon.space",
+      "avatar": "https://mapstodon.space/avatars/original/missing.png"
+    },
+    "text": "#30DayMapChallenge Day29: Raster Assessing Vegetation Loss Following the Saumos Wildfire in France Using ESA Copernicus Satellite Imagery",
+    "postedAt": "2026-11-29T21:59:26.005Z",
+    "day": 29,
+    "image": "https://mapstodata.s3.eu-west-par.io.cloud.ovh.net/media_attachments/files/117/701/964/358/260/010/small/1520ede28407f205.png",
+    "color": "#f8f8e8",
+    "hash": "b29a9296a6b6b447",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
+    "id": "bluesky:at://did:plc:fjgnfxgy6sz7erbxen4r6urr/app.bsky.feed.post/3n3i4gg4p2h2w",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/stamen.com/post/3n3i4gg4p2h2w",
+    "author": {
+      "name": "Stamen Design",
+      "handle": "@stamen.com",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fjgnfxgy6sz7erbxen4r6urr/bafkreig4mpp4zelppsswhhfwobxmyuwl7dg6fkzwaod5zcpps4mjtzyiei"
+    },
+    "text": "#30DayMapChallenge Day 29: Raster Alex Parlato's \"Shadow Abstraction\" reduces terrain to two values: sun or shadow. The sun follows its real path for each place and date, so you can watch a day sweep…",
+    "postedAt": "2026-11-29T21:01:27.277Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Afjgnfxgy6sz7erbxen4r6urr/bafkreibhcyjhuvfealv3rwezdkbg7lox56kcpereuantttcmcf65qznxfi/thumbnail.jpg",
+    "color": "#080808",
+    "hash": "9c8d292bb19b9797",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "bluesky",
+        "url": "https://bsky.app/profile/did:plc:fjgnfxgy6sz7erbxen4r6urr/post/3n3i4gg4p2h2w"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://bsky.brid.gy/convert/ap/at://did:plc:fjgnfxgy6sz7erbxen4r6urr/app.bsky.feed.post/3n3i4gg4p2h2w"
+    ]
+  },
+  {
     "id": "bluesky:at://did:plc:bd6k5d6skn5zapt7nbomnldz/app.bsky.feed.post/3n3hxjzaul22u",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/mepa1363.com/post/3n3hxjzaul22u",

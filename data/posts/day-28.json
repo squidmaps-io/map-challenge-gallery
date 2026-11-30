@@ -1,5 +1,23 @@
 [
   {
+    "id": "bluesky:at://did:plc:eumhs72iungosnzbx7b2w6qd/app.bsky.feed.post/3n3jafqjtsk27",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/maptheclouds.bsky.social/post/3n3jafqjtsk27",
+    "author": {
+      "name": "maptheclouds.bsky.social",
+      "handle": "@maptheclouds.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eumhs72iungosnzbx7b2w6qd/bafkreigagkcz5n4ban3fcc2vxn6oyofix3bncnlppel5p2xrokfuxowdoa"
+    },
+    "text": "Open City · Day 28/30 · Feeling ❄️ Piața Unirii in Cluj-Napoca, season by season, a 3D map story in MapLibre and Three.js. At the end, the square sits in a snow globe. Inspired by Raluca Nicola. How…",
+    "postedAt": "2026-11-30T07:45:19.370Z",
+    "day": 28,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Aeumhs72iungosnzbx7b2w6qd/bafkreiebxtzeemilusmhp5zvd7a5ihh6wit5nrvck6w4wpwdy56k6xy3km/thumbnail.jpg",
+    "color": "#d8f8f8",
+    "hash": "8ed0dc154793b4e6",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
     "id": "bluesky:at://did:plc:ypyh6tp6tx5n77twqz2qmytt/app.bsky.feed.post/3n3fqufzunc27",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/jpamado.bsky.social/post/3n3fqufzunc27",
