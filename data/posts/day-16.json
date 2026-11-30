@@ -1,5 +1,23 @@
 [
   {
+    "id": "bluesky:at://did:plc:rpi5p4dknmfdr4ala6n5n65o/app.bsky.feed.post/3n3jkibzfxc2r",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/isroeaw.bsky.social/post/3n3jkibzfxc2r",
+    "author": {
+      "name": "Institut für Stadt- und Regionalforschung",
+      "handle": "@isroeaw.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rpi5p4dknmfdr4ala6n5n65o/bafkreifsgyg4bpctcvrn3jnjwpp5qswzo5lqbfz5dplpfglhu3qd3bbkgm"
+    },
+    "text": "Day 16: Collaborative map: This map was created in the scope of the TransHerit project together with inhabitants and visitors of Erzsébetváros. A participatory mapping event was organised by KULT7 on…",
+    "postedAt": "2026-11-30T10:45:42.196Z",
+    "day": 16,
+    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rpi5p4dknmfdr4ala6n5n65o/bafkreihmdsv7ugnoyksdr2xvnsan6jhxktgfotie7h6jhz2ll3outmt6fy",
+    "color": "#f8f8f8",
+    "hash": "5c4c66464c4e5031",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
     "id": "bluesky:at://did:plc:r6eqigh5q6s46qglqliid2zk/app.bsky.feed.post/3n2tner47jc2p",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/buschbrian.bsky.social/post/3n2tner47jc2p",
