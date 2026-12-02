@@ -1,5 +1,32 @@
 [
   {
+    "id": "bluesky:at://did:plc:nytjvigw5fzupdb32uzgrwqi/app.bsky.feed.post/3n3ltzlzkm32h",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/tickerkarte.de/post/3n3ltzlzkm32h",
+    "author": {
+      "name": "tickerkarte.de",
+      "handle": "@tickerkarte.de",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nytjvigw5fzupdb32uzgrwqi/bafkreiglun2wu6z5tgpfou7ky3sigswqr7onvsdaxpwoen45gdta7ersiq"
+    },
+    "text": "#30DayMapChallenge Day 29, Raster (late): two years of police reports from Brandenburg, Berlin and Saxony in 5-km pixels. Traffic is the most common report in 624 of 1,001 pixels. Violence and robber…",
+    "postedAt": "2026-12-01T08:41:45.842Z",
+    "day": 29,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Anytjvigw5fzupdb32uzgrwqi/bafkreid2jxtg64yoyw5gpziiaxthoonbbkhky4k4aih4ofyggl6duqcsim/thumbnail.jpg",
+    "color": "#f8f8f8",
+    "hash": "81a7766e4f393993",
+    "imageCount": 1,
+    "source": "feed",
+    "alsoOn": [
+      {
+        "platform": "mastodon",
+        "url": "https://mastodon.social/@tickerkarte/117710184618432137"
+      }
+    ],
+    "mergedIds": [
+      "mastodon:https://mastodon.social/ap/users/117490470636616464/statuses/117710184618432137"
+    ]
+  },
+  {
     "id": "bluesky:at://did:plc:6fpgmbazsx6xgdzhdwfrzqaj/app.bsky.feed.post/3n3kuvxxglc2d",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/tchaulla.bsky.social/post/3n3kuvxxglc2d",

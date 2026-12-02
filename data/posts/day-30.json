@@ -1,5 +1,23 @@
 [
   {
+    "id": "bluesky:at://did:plc:r6eqigh5q6s46qglqliid2zk/app.bsky.feed.post/3n3mqhegywr2v",
+    "platform": "bluesky",
+    "url": "https://bsky.app/profile/buschbrian.bsky.social/post/3n3mqhegywr2v",
+    "author": {
+      "name": "Brian Busch, GISP",
+      "handle": "@buschbrian.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:r6eqigh5q6s46qglqliid2zk/bafkreihfvciex2jgfgutbzbyqpndbaof45gf7rzcq5sky2yfc7oqb3dur4"
+    },
+    "text": "Day 30, part two: I asked eight AI models for a 45-second reel of how each made its map, cut only from frames saved during the run. Each clock comes from its own log. No person drew the sheets. #30Da…",
+    "postedAt": "2026-12-01T17:10:32.190Z",
+    "day": 30,
+    "image": "https://video.bsky.app/watch/did%3Aplc%3Ar6eqigh5q6s46qglqliid2zk/bafkreiavrr7rv6d6cgznydksc5fas7udmjohdl2dox6ulqxa3xmsyr37te/thumbnail.jpg",
+    "color": "#281818",
+    "hash": "5aa68e084cc91a40",
+    "imageCount": 1,
+    "source": "feed"
+  },
+  {
     "id": "bluesky:at://did:plc:vmhueh6cb76rpiinadtuvmz3/app.bsky.feed.post/3n3kxr3djb22n",
     "platform": "bluesky",
     "url": "https://bsky.app/profile/chriswhong.bsky.social/post/3n3kxr3djb22n",
